@@ -1,0 +1,5 @@
+# O site fica na subpasta site-dra-geovanna (index.html + img/).
+# Sem isto a Netlify procura o index.html na raiz do repositório e mostra 404.
+[build]
+  publish = "site-dra-geovanna"
+  command = ""
