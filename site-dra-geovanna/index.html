@@ -350,6 +350,10 @@ details p{color:var(--muted);margin:0;padding:0 56px 26px 0;max-width:36em}
 .local-box address{font-style:normal;font-size:19px;line-height:1.6;color:var(--ink);margin:0 0 18px}
 .local-box address span{color:var(--muted)}
 .local-box p{color:var(--muted);margin:0}
+.local-box .tel{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:19px;font-weight:500;color:var(--ink);text-decoration:none;transition:color .3s}
+.local-box .tel svg{width:22px;height:22px;color:var(--wa)}
+.local-box .tel:hover{color:var(--mauve)}
+[data-theme=dark] .local-box .tel svg{color:#3DBF74}
 .local-box .acts{background:var(--deep);display:flex;flex-direction:column;justify-content:center;gap:12px}
 .local-box .acts .btn-c{background:#fff;color:#34232A;box-shadow:none}
 .local-box .acts .btn-c:hover{background:var(--blush);color:#34232A}
@@ -690,6 +694,7 @@ footer a{color:var(--mauve)}
           <h2 id="loc-t">Consultório em São Luís</h2>
           <address>Av. dos Holandeses, 6916, sala 1013<br><span>Marcus Barbosa Intelligent Office</span><br>Calhau, São Luís – MA</address>
           <p>Segunda a sexta, das 9h às 18h, com horário marcado.</p>
+          <a class="tel js-wa" href="#" aria-label="WhatsApp (98) 98495-2391"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg>(98) 98495-2391</a>
         </div>
         <div class="acts">
           <a class="btn btn-c" href="https://www.google.com/maps/place/?q=place_id:ChIJkx0e3IuN9gcRP4Ut_IiZRqY" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
@@ -709,7 +714,7 @@ footer a{color:var(--mauve)}
   </section>
 </main>
 
-<footer><div class="wrap"><div class="foot"><span>Dra. Geovanna Marreiros, Harmonização Orofacial, CRO-MA 6041</span><span>Proposta de site desenvolvida pela <a href="https://sobrekodetech.netlify.app/" target="_blank" rel="noopener noreferrer">Kode Tech</a></span></div></div></footer>
+<footer><div class="wrap"><div class="foot"><span>Dra. Geovanna Marreiros, Harmonização Orofacial, CRO-MA 6041. WhatsApp <a class="js-wa" href="#">(98) 98495-2391</a></span><span>Proposta de site desenvolvida pela <a href="https://sobrekodetech.netlify.app/" target="_blank" rel="noopener noreferrer">Kode Tech</a></span></div></div></footer>
 
 <div class="mbar" id="mbar"><a class="btn btn-c" href="#agendar">Agendar avaliação</a></div>
 <a class="wa js-wa" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg></a>
